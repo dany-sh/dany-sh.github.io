@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Jigsaw Bay player support for iPhone and iPad. Get help with puzzles, Photo Studio, purchases and optional ads, and read the privacy policy.">
+  <meta name="theme-color" content="#faf5e9">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Jigsaw Bay · Player support and privacy</title>
+  <link rel="icon" type="image/png" href="icon.png">
+  <style>
+    :root{
+      --paper:#faf5e9;--card:#fffdf6;--ink:#123c43;--text:#2c4c4f;--sea:#0e5756;--edge:#d9d1bc;
+      --copper:#91451d;--serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+      font:100%/1.62 "Avenir Next",Avenir,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+      color:var(--text);background:var(--paper);-webkit-text-size-adjust:100%;scroll-padding-block:1.2rem;
+    }
+    *{box-sizing:border-box}
+    body,h1,h2,h3,p,figure{margin:0}
+    body{overflow-wrap:anywhere}
+    .wrap{width:min(66rem,100%);margin-inline:auto;padding-inline:max(1.25rem,env(safe-area-inset-left)) max(1.25rem,env(safe-area-inset-right))}
+    a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:.2em}
+    a:hover{text-decoration-thickness:2px}
+    a:focus-visible,summary:focus-visible{outline:3px solid #b7571b;outline-offset:4px;border-radius:4px}
+    a.skip{position:absolute;left:1rem;top:-10rem;z-index:2;padding:.7rem 1rem;background:var(--card)}
+    a.skip:focus{top:1rem}
+    header{border-bottom:1px solid var(--edge)}
+    header .wrap,nav,.brand,footer .wrap,.actions{display:flex;align-items:center;flex-wrap:wrap}
+    header .wrap,footer .wrap{justify-content:space-between;gap:.8rem;padding-block:1.25rem}
+    .brand{gap:.8rem;text-decoration:none;font:600 1.7rem/1.05 var(--serif);letter-spacing:-.04em;color:var(--ink)}
+    .brand img{width:3rem;height:3rem;border-radius:23%;box-shadow:0 1px 3px #19383435}
+    nav{gap:clamp(.8rem,3.1vw,2.3rem);font-weight:650;font-size:.94rem}
+    nav a{display:inline-flex;align-items:center;min-height:2.75rem;text-decoration:none}
+    nav a:hover,nav a:focus-visible{text-decoration:underline}
+    h1,h2,h3{color:var(--ink);font-family:var(--serif);font-weight:550;line-height:1.12;text-wrap:balance;letter-spacing:-.032em}
+    h1{font-size:clamp(2.55rem,5.45vw,4.1rem);line-height:1.04;max-width:10ch}
+    h2{font-size:clamp(2rem,3.4vw,2.8rem)}
+    h3{font-size:1.4rem}
+    .stamp{font-size:.76rem;letter-spacing:.15em;font-weight:750;line-height:1.45;text-transform:uppercase;color:var(--copper);margin-bottom:.85rem}
+    .intro{display:grid;grid-template-columns:1fr minmax(16rem, .94fr);align-items:center;gap:clamp(2rem,6vw,5rem);padding-block:clamp(2rem,5.5vw,4.6rem)}
+    .lead{margin-top:1rem;font-size:1.1rem;max-width:42ch}
+    .actions{gap:.7rem 1.25rem;margin-block:1.15rem .5rem}
+    .button{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;min-height:3rem;padding:.65rem 1.18rem;background:var(--sea);border-radius:.85rem;color:white;text-decoration:none;font-weight:650;line-height:1.3;text-align:center}
+    .button:hover{background:#0a4040}
+    .button svg{width:1.25em;height:1.25em;flex:none}
+    .art{position:relative;margin:.5rem;transform:rotate(2deg);padding:clamp(.55rem,1.4vw,.95rem);background:var(--card);border:1px solid var(--edge);box-shadow:1px 5px 15px #493d231a}
+    .art img{display:block;width:100%;height:auto}
+    figcaption{padding-top:.65rem;display:flex;align-items:baseline;justify-content:space-between;gap:.5rem;flex-wrap:wrap;font:italic 1.1rem/1.2 var(--serif);color:var(--ink)}
+    figcaption span{color:var(--copper);font:650 .7rem/1.3 "Avenir Next",sans-serif;letter-spacing:.1em;text-transform:uppercase}
+    .quick,.policy{display:grid;grid-template-columns:minmax(12rem,1fr) minmax(0,2.06fr);align-items:start;gap:2rem}
+    .quick,.policy{padding-block:clamp(2rem,5vw,3.6rem);border-top:1px solid var(--edge)}
+    .quick p,.policy p,.report p{max-width:65ch}
+    .aside p:not(.stamp){margin-top:1rem;font-size:.98rem}
+    .list{border-block-start:1px solid var(--edge)}
+    details{border-bottom:1px solid var(--edge)}
+    summary{cursor:pointer;font-weight:650;color:var(--ink);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;line-height:1.4;min-height:3.7rem;padding:.92rem 0}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";font:400 1.6rem/1 var(--serif);color:var(--copper)}
+    details[open] summary::after{content:"−"}
+    details p{padding:0 1rem 1.1rem 0}
+    .report{margin-bottom:clamp(2rem,5vw,3.6rem);padding:clamp(1.35rem,3.3vw,2.5rem);background:#e4eee4;border-radius:1.2rem;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(12rem,.8fr);align-items:center;gap:1.5rem;border:1px solid #bccfc1}
+    .report h2{font-size:clamp(1.9rem,3vw,2.35rem);margin-bottom:.8rem}
+    .report .contact{justify-self:center}
+    .contact{display:flex;flex-direction:column;gap:.6rem;align-items:flex-start}
+    .policy h2{margin-bottom:1rem}
+    .policy h3{margin:1.45rem 0 .5rem}
+    .policy .body p+p{margin-top:.75rem}
+    .policy .body p:first-child{font-size:1.075rem}
+    strong{font-weight:650;color:var(--ink)}
+    footer{border-top:1px solid var(--edge);font-size:.93rem}
+    footer a{padding:.65rem 0}
+    @media(max-width:48rem){
+      .intro{grid-template-columns:1.1fr .9fr;gap:1.4rem}
+      .quick,.policy{grid-template-columns:1fr;gap:1rem}
+      .aside p:not(.stamp){margin-top:.55rem}
+      .report{grid-template-columns:1fr;gap:1rem}
+      .report .contact{justify-self:start}
+    }
+    @media(max-width:39rem){
+      header .wrap{padding-block:1rem .25rem;gap:.35rem}
+      nav{width:100%;justify-content:space-between;font-size:.9rem;column-gap:.8rem}
+      .intro{grid-template-columns:1fr;gap:1.5rem}
+      .art{width:min(95%,24rem);justify-self:center;transform:rotate(1.5deg)}
+      h1{max-width:none}
+      .lead{font-size:1.04rem}
+      .actions{margin-bottom:0}
+      footer .wrap{gap:.2rem 1.1rem}
+    }
+    @media print{header nav,.skip,.actions,.art,footer{display:none}.intro,.quick,.policy,.report{display:block;padding-block:1rem}.report{padding:0;border:none}details>*{display:block!important}}
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#support">Skip to support</a>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="icon.png" alt="" width="1024" height="1024">Jigsaw Bay</a>
+      <nav aria-label="On this page"><a href="#support">Support</a><a href="#report-ad">Report an ad</a><a href="#privacy">Privacy policy</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="support" aria-labelledby="support-title">
+      <div class="intro">
+        <div>
+          <p class="stamp">Jigsaw Bay support · iPhone &amp; iPad</p>
+          <h1 id="support-title">How can we help?</h1>
+          <p class="lead">If a piece won’t fit or a purchase is missing, tell us what happened. Your device model and game version help. Please leave out passwords and payment details.</p>
+          <div class="actions">
+            <a class="button" href="mailto:dshayest@gmail.com?subject=Jigsaw%20Bay%20support">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>
+              Email support
+            </a>
+            <a href="mailto:dshayest@gmail.com">dshayest@gmail.com</a>
+          </div>
+        </div>
+        <figure class="art">
+          <img src="dolphin-bay.webp" width="1280" height="826" alt="Two dolphins leap above the waves at sunset.">
+          <figcaption>Dolphin Bay <span>World Tour · No. 01</span></figcaption>
+        </figure>
+      </div>
+      <div class="quick">
+        <div class="aside">
+          <p class="stamp">Playing the game</p>
+          <h2>Quick answers</h2>
+          <p>To find your game version, open <strong>Worlds</strong> on the map and tap the version number.</p>
+        </div>
+        <div class="list">
+          <details>
+            <summary>How do I move and turn a piece?</summary>
+            <p>Drag it onto the board, or tap it and then tap its spot. Tap a face-down piece to flip it. Select a turned piece and tap <strong>Rotate</strong>. On larger boards, use <strong>Spread</strong> to separate loose pieces or <strong>Edges</strong> to find the border.</p>
+          </details>
+          <details>
+            <summary>How do I protect my progress?</summary>
+            <p>Update the game in place on the same device. Deleting the app can erase your progress, saved photo puzzles and local credits. Jigsaw Bay has no account-based sync between devices. If a puzzle stops responding, reopen the app before trying anything else.</p>
+          </details>
+          <details>
+            <summary>How do I make a photo puzzle?</summary>
+            <p>Open <strong>Photo Studio</strong> on the map. Choose a sample or a photo, pick 6, 12 or 24 pieces, then tap <strong>Create puzzle</strong>. For import problems, try a JPEG or PNG under 32 MB. Your first photo is free. Each new photo you unlock includes all three sizes, replays and gifts.</p>
+          </details>
+          <details>
+            <summary>Where are my credits and purchases?</summary>
+            <p>Tap the ticket at the top of <strong>Photo Studio</strong>. For <strong>Unlimited Photos</strong>, sign in with the Apple Account you used to buy it, then choose <strong>Restore purchases</strong>. Credit packs are consumable and stay on that device. If a purchase is missing, reconnect to the internet and reopen the game before buying again. See <a href="https://support.apple.com/en-us/108096">Apple’s purchase help</a>.</p>
+          </details>
+          <details>
+            <summary>How do I change music or vibrations?</summary>
+            <p>Tap the speaker to open <strong>Sound and haptics</strong>. You can adjust music, ambience and sound effects separately. Haptics work on supported devices and pause when Reduce Motion is on.</p>
+          </details>
+          <details>
+            <summary>Can I play without watching ads?</summary>
+            <p>Yes. All 100 numbered levels are free and play offline. When you’re online, you can choose to finish an ad for a stamp or earn one photo credit per day in Photo Studio. If a video is unavailable, you can keep playing.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="report" id="report-ad" aria-labelledby="report-title">
+      <div>
+        <p class="stamp">A concern about an ad</p>
+        <h2 id="report-title">Report an ad</h2>
+        <p>If an ad was inappropriate, misleading or hard to close, tell us what you saw. If you can, include the advertiser’s name, when you saw it, your time zone and where it appeared in the game. A screenshot is optional. Please cover any personal details.</p>
+      </div>
+      <div class="contact">
+        <a class="button" href="mailto:dshayest@gmail.com?subject=Jigsaw%20Bay%20ad%20report&amp;body=What%20I%20saw%3A%20%0AAdvertiser%20%28if%20known%29%3A%20%0AWhen%20and%20time%20zone%3A%20%0AWhere%20in%20the%20game%3A%20">Email an ad report</a>
+        <a href="mailto:dshayest@gmail.com?subject=Jigsaw%20Bay%20ad%20report">dshayest@gmail.com</a>
+      </div>
+    </section>
+    <section id="privacy" class="policy" aria-labelledby="privacy-title">
+      <div class="aside">
+        <p class="stamp">Jigsaw Bay · iOS &amp; iPadOS</p>
+        <h2 id="privacy-title">Privacy policy</h2>
+        <p>Updated <time datetime="2026-12-28">December 28, 2026</time></p>
+        <p>Daniel Shayesteh<br><a href="mailto:dshayest@gmail.com?subject=Jigsaw%20Bay%20privacy">dshayest@gmail.com</a></p>
+      </div>
+      <div class="body">
+        <p>You can play Jigsaw Bay without creating an account. The game stores your progress, settings, stamp balance and photo puzzles locally on your device.</p>
+        <h3>Photos and gifts</h3>
+        <p>Photo Studio uses the photo or camera image you choose to make a local copy for your puzzle. The game removes the original file name and embedded location metadata. It does not send your pictures or gift messages to the developer or ad providers.</p>
+        <p>When you share a playable gift, the file contains the picture and any message or name you include. Recipients can keep or forward it. You choose the destination in the share sheet. The service you use handles the shared file under its own privacy policy.</p>
+        <h3>Purchases</h3>
+        <p>Apple handles payments through the App Store. The game uses Apple’s StoreKit to verify purchases and keeps transaction identifiers locally to deliver credits once. Jigsaw Bay does not receive your card details. See <a href="https://www.apple.com/legal/privacy/data/en/app-store/">App Store &amp; Privacy</a>.</p>
+        <h3>Optional ads and consent</h3>
+        <p>Choosing a rewarded ad or opening <strong>Ad privacy options</strong> triggers a consent check with Google’s User Messaging Platform. It may process your approximate region, interactions, privacy choices and performance data to display the right options. You can revisit those choices where available through the speaker button under <strong>Ad privacy options</strong>.</p>
+        <p>Jigsaw Bay asks Google Mobile Ads for non-personalized rewarded ads with a maximum content rating of G. The game disables Google’s publisher first-party ID, does not request permission to track you across apps or websites, and does not access Apple’s advertising identifier (IDFA) or your device’s location services.</p>
+        <p>Google may use your IP address to estimate your general area. Its ads software may also process other device identifiers, ad impressions, taps, video views, app interactions, crash reports, performance and other diagnostics. Some of this information may be associated with your device. Google uses it to deliver and measure ads, analyze performance, prevent fraud and fix problems.</p>
+        <p>Read <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner apps</a> and <a href="https://policies.google.com/privacy">Google’s privacy policy</a> for its data handling and retention practices.</p>
+        <h3>Support and ad reports</h3>
+        <p>An email link opens a draft. You choose whether to send it. If you do, the developer receives your email address, message and any attachments through Gmail. This information is used to respond, troubleshoot and investigate reports. Relevant ad details may be shared with Google to investigate a complaint. Please leave out passwords, payment details and private photos.</p>
+        <p>Support messages and reports are kept as needed to address the issue and related follow-up. To request access, correction or deletion of a message, <a href="mailto:dshayest@gmail.com?subject=Jigsaw%20Bay%20privacy%20request">email the developer</a> from the address you used.</p>
+        <h3>Deleting local data</h3>
+        <p>In <strong>Photo Studio</strong>, open <strong>My Puzzles</strong>, choose an imported photo and tap <strong>Remove photo</strong>. This deletes that puzzle and its boards. Your original stays in your photo library. Removing a puzzle does not return a credit or recall shared copies.</p>
+        <p>Local game data stays on your device until removed or the app is deleted. Deleting the app can permanently erase progress and unused credits. Device backups and Apple’s purchase records are managed separately through Apple.</p>
+        <h3>This website</h3>
+        <p>This page uses no analytics scripts or advertising. GitHub Pages hosts it and logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>Jigsaw Bay · Daniel Shayesteh</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
