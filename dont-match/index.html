@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Privacy, troubleshooting and player support for Don’t Match, a two-player party game for iPhone.">
+<title>Don’t Match · Privacy and player support</title>
+<style>
+:root{--ink:#281945;--plum:#5236a9;--mint:#82eed5;--sun:#ffda68;--paper:#fffcf3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.08rem/1.56 ui-rounded,"Avenir Next",system-ui,sans-serif}
+header{background:var(--ink);color:white}
+.wrap{width:min(calc(100% - 2.5rem),46rem);margin:auto}
+.hero{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:2.5rem 0 2rem}
+h1,h2,h3,p{margin:0}
+h1,h2{line-height:1.09;letter-spacing:-.045em;font-weight:900}
+h1{font-size:clamp(2.4rem,8vw,4.1rem);color:var(--sun)}
+h2{font-size:clamp(2rem,6vw,2.85rem);margin-bottom:1rem}
+h3{font-size:1.17rem;line-height:1.35;margin:1.55rem 0 .36rem}
+h1+p{margin-top:.58rem;color:#f2edff}
+svg{flex:none;width:29%;max-width:11em;height:auto}
+nav{display:flex;flex-wrap:wrap;gap:.7rem;padding-bottom:1.65rem}
+a{color:var(--plum);text-underline-offset:.17em;font-weight:700;overflow-wrap:anywhere}
+a:focus-visible{outline:4px solid #ed588c;outline-offset:4px}
+nav a,.email{display:inline-flex;align-items:center;background:var(--mint);color:var(--ink);padding:.62rem 1.15rem;border-radius:2rem;text-decoration:none;min-height:48px}
+nav a:first-child{color:white;background:#4a3869}
+nav a:hover,.email:hover{text-decoration:underline}
+section{padding:2.6rem 0 2.8rem;scroll-margin-top:.5rem}
+.intro{font-size:1.19rem;font-weight:680}
+small{display:block;color:#685975;margin-top:1.75rem}
+#support{background:#ede7ff;border-top:3px solid var(--ink)}
+.email{margin-top:1rem;border:2px solid var(--ink);box-shadow:0 3px var(--ink);max-width:100%}
+footer{padding:1.45rem 0;font-size:.95rem}
+footer .wrap{display:flex;gap:1rem;flex-wrap:wrap;justify-content:space-between}
+@media(max-width:34rem){.hero{padding:1.65rem 0 1.2rem}.hero svg{width:23%}nav a{padding-inline:.9rem}section{padding:2rem 0}body{font-size:1rem}}
+@media(max-width:24rem){.hero svg{display:none}}
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="wrap">
+    <div class="hero">
+      <div><h1>Don’t Match</h1><p>Two players. One or two iPhones.</p></div>
+      <svg viewBox="0 0 178 118" aria-hidden="true">
+        <g transform="rotate(-12 51 60)" stroke="#281945" stroke-width="5" stroke-linecap="round">
+          <rect x="10" y="10" width="82" height="99" rx="21" fill="#82eed5"/>
+          <path d="M33 49v10m25-10v10m-23 13q13 12 26-2" fill="none"/>
+        </g>
+        <g transform="rotate(11 124 60)" stroke="#281945" stroke-width="5" stroke-linecap="round">
+          <rect x="81" y="12" width="82" height="99" rx="21" fill="#ffda68"/>
+          <path d="M103 50v10m26-10v10m-28 12q13 14 27 1" fill="none"/>
+        </g>
+      </svg>
+    </div>
+    <nav aria-label="Player information"><a href="#privacy">Privacy policy</a><a href="#support">Player support</a></nav>
+  </div>
+</header>
+<main>
+  <section class="wrap" id="privacy" aria-labelledby="policy">
+    <h2 id="policy">Privacy policy</h2>
+    <p class="intro">Don’t Match works without an account. I don’t collect gameplay or personal data through the app. There are no ads, trackers or third-party analytics.</p>
+    <h3>What stays on your phone</h3>
+    <p>The game saves settings, scores, streaks, prompt order, an automatically saved one-phone Classic game, and any pending purchase requests. It never records your voice or checks your location. Spoken answers stay in the room.</p>
+    <h3>When you connect two phones</h3>
+    <p>Local Network access lets the phones find each other and exchange room and game information directly. This includes cards, timing, scores and which player has locked in. Secret Picks choices stay on the choosing phone until both players lock in. Both phones then receive the reveal. There is no developer-run game server.</p>
+    <p>Random identifiers let you rejoin a room and keep a shared Daily Duo streak. Up to four recent room records are kept. They work for 24 hours and expire from the list as rooms are used. The app keeps up to 64 daily completion records. When joining a room, your phone sends the host up to 24 recent random Daily Duo identifiers to look for shared wins. Some may be from games with other partners. These are not your name, contact information or device ID.</p>
+    <h3>Purchases and sharing</h3>
+    <p>Apple processes purchases. The app checks Apple’s purchase records to unlock decks. I never receive your payment details. When you choose Share, you decide which app receives your scorecard or invitation. It contains no answers, names or room codes. The receiving app applies its own privacy policy.</p>
+    <h3>Your controls</h3>
+    <p>Turn off Local Network for Don’t Match in iPhone Settings to disable nearby play. Use Delete App to remove the local game records. Offloading keeps app data, and restoring a device backup may restore saved data. Deleting the app does not erase Apple’s purchase history. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> for Apple’s services.</p>
+    <h3>This page and support email</h3>
+    <p>GitHub Pages hosts this page and may log web requests, including IP addresses, under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>. This page adds no tracking scripts or cookies.</p>
+    <p>If you email me, I use your address and what you send to answer your request. I keep correspondence only as long as needed to resolve the issue or meet legal obligations. I don’t sell it or use it for marketing. You can <a href="#support">contact me</a> to ask about access, correction or deletion.</p>
+    <small>Daniel Shayesteh · Updated December 29, 2026</small>
+  </section>
+  <section id="support" aria-labelledby="help">
+    <div class="wrap">
+      <h2 id="help">Player support</h2>
+      <p class="intro">Need a hand? Email Daniel Shayesteh, the developer of Don’t Match.</p>
+      <a class="email" href="mailto:dshayest@gmail.com?subject=Don%E2%80%99t%20Match%20support">dshayest@gmail.com</a>
+      <h3>Can’t find the other phone?</h3>
+      <p>Update both phones to the same build. Turn on Wi-Fi, connect to the same network and allow Local Network on both iPhones in Settings under Privacy &amp; Security. Choose Two phones on each. One player creates a room. The other joins with the six digits. Keep both games open while connecting.</p>
+      <h3>Missing a deck?</h3>
+      <p>Use the Apple Account that bought it and tap Restore purchases in Settings or the deck picker. Each deck is a one-time purchase. Original Trio unlocks Date Night, Road Trip and Roommates. In a nearby room, only the host needs to own the deck. Joining a game doesn’t unlock it permanently for the guest.</p>
+      <h3>Reporting an issue</h3>
+      <p>Include your iPhone model, iOS version, the version at the bottom of the game’s Settings, and what happened. For two phones, mention which one hosted. Please leave out room codes, passwords and payment details.</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span>© 2026 Daniel Shayesteh</span><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
